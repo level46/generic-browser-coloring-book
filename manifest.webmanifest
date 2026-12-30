@@ -1,0 +1,19 @@
+{
+  "id": "generic-browser-coloring-book/color.html",
+  "name": "Generic Browser Coloring Book",
+  "short_name": "Coloring Book",
+  "description": "Color by number, with your own photos and pictures you make yourself.",
+  "lang": "en",
+  "start_url": "color.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#10182e",
+  "theme_color": "#10182e",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

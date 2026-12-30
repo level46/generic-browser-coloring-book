@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#10182e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coloring Book">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/tab.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<title>Picture Studio: Generic Browser Coloring Book</title>
+</head>
+<body class="studio">
+<header class="g-head">
+  <a class="icon-btn" href="color.html" data-i18n-aria="studio.back"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg></a>
+  <h1 data-i18n="tab.studio">Picture Studio</h1>
+  <div class="lang" role="group" data-i18n-aria="aria.lang"><button data-lang="en">EN</button><button data-lang="de">DE</button></div>
+</header>
+<main>
+  <section class="panel show">
+    <div class="preview">
+      <div><h2 data-i18n="studio.picture">Picture</h2><img id="picture" class="frame" alt=""></div>
+      <div><h2 id="puzzleTitle"></h2><canvas id="puzzle" class="frame" width="560" height="560"></canvas></div>
+    </div>
+    <div class="counts" id="counts" aria-live="polite"></div>
+    <div class="save">
+      <label class="field"><span data-i18n="studio.name">Name</span><input type="text" id="name" maxlength="60"></label>
+      <button class="btn" id="keep" data-i18n="studio.keep">Keep it</button>
+      <button class="btn primary" id="start" data-i18n="studio.start">Color it</button>
+    </div>
+  </section>
+  <section class="panel controls">
+    <div><h2 data-i18n="studio.variation">Variation</h2>
+      <div class="row vary">
+        <button class="btn" id="prev" data-i18n-aria="studio.prev">‹</button>
+        <input type="number" id="seed" min="1" max="999999" inputmode="numeric" data-i18n-aria="studio.number">
+        <button class="btn" id="next" data-i18n-aria="studio.next">›</button>
+        <button class="btn" id="dice" data-i18n="studio.new">New variation</button>
+      </div></div>
+    <div><h2 data-i18n="studio.style">Style</h2><div class="chips" id="styles"></div></div>
+    <div><h2 data-i18n="studio.palette">Colors</h2><div class="pal" id="palettes"></div></div>
+  </section>
+</main>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="module" src="src/studio.js"></script>
+</body>
+</html>
